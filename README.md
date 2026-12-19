@@ -1,11 +1,17 @@
-## Hi there 👋
+Hi, I'm Mohit 👋
 
-<!--
-**scalarinferometry-ui/scalarinferometry-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Physics postgraduate aiming for a PhD in solar physics
 
-- 🔭 I’m currently working on Solar physics 
-- 🌱 I’m currently learning SunPy
-- 👯 I’m looking to collaborate on a quantum biology research project.
-- 🤔 I’m looking for help with all of my research interests.
-- 💬 Ask me about consciousness, foundations of quantum mechanics, physics of biological systems, early universe cosmology, solar physics 
-- 📫 How to reach me: scalarinferometry@gmail.com
+What I'm working on
+- Solar physics: sunspots, the solar cycle and solar data analysis with Python
+- Physics of biological systems and quantum biology
+- Notes and worked problems in quantum mechanics, mathematical physics and classical mechanics
+
+Also curious about
+Early universe cosmology · foundations of quantum mechanics · simulating biological systems from scratch
+
+#Tools
+Python · NumPy · SciPy · Matplotlib · Jupyter · learning SunPy and Astropy
+
+#Research log
+I keep dated notes on what I read, try and find, including what doesn't work. Feedback and collaboration are welcome.
