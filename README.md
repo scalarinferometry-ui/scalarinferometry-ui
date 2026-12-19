@@ -15,3 +15,5 @@ Python · NumPy · SciPy · Matplotlib · Jupyter · learning SunPy and Astropy
 
 #Research log
 I keep dated notes on what I read, try and find, including what doesn't work. Feedback and collaboration are welcome.
+
+E-mail: scalarinferometry@gmail.com
