@@ -7,13 +7,13 @@ What I'm working on
 - Physics of biological systems and quantum biology
 - Notes and worked problems in quantum mechanics, mathematical physics and classical mechanics
 
-Also curious about
+Also curious about :
 Early universe cosmology · foundations of quantum mechanics · simulating biological systems from scratch
 
-#Tools
+Tools :
 Python · NumPy · SciPy · Matplotlib · Jupyter · learning SunPy and Astropy
 
-#Research log
+Research log :
 I keep dated notes on what I read, try and find, including what doesn't work. Feedback and collaboration are welcome.
 
 E-mail: scalarinferometry@gmail.com
